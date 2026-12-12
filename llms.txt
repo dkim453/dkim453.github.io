@@ -3,18 +3,15 @@
 > 한국의 모바일 게임 개발사 아우쿠악랩스의 사이트예요. 방치형 채굴 게임 '뒤뜰에서 보물캐기'의 소개·자주 묻는 질문, 게임 가이드, 브라우저 도구가 있어요. 문의: aucuaglabs@gmail.com
 
 ## 게임
-- [뒤뜰에서 보물캐기 — 광부가 알아서 캐는 방치형 채굴 게임](https://dkim453.github.io/daebak-mine/): 나뭇가지 하나로 시작해 지구 핵과 우주까지 파 내려가는 방치형 채굴 게임이에요. 토스 앱(설치 없이), Google Play, 원스토어에서 무료로 할 수 있어요.
+- [뒤뜰에서 보물캐기 — 광부가 알아서 캐는 방치형 채굴 게임](https://dkim453.github.io/daebak-mine/): 나뭇가지 하나로 시작해 지구 핵과 우주까지 파 내려가는 방치형 채굴 게임이에요. 안드로이드 폰에서 Google Play로 무료로 받을 수 있어요.
 
 ## 가이드
 - [땅파기 게임 모바일판 있나요? 아이폰·안드로이드 가격과 무료로 비슷한 게임](https://dkim453.github.io/guide/digging-game-mobile/): '땅파기 게임'(A Game About Digging A Hole)은 2025년 7월 31일 아이폰·안드로이드판이 나왔어요. 한국 가격은 App Store 7,700원, Google Play 8,000원이에요(2026년 12월 13일 확인).
-- [설치 없이 폰에서 바로 하는 게임: 토스 미니앱 게임과 웹 게임](https://dkim453.github.io/guide/no-install-games/): 앱을 깔지 않고 폰에서 바로 게임을 하는 방법은 토스 같은 앱 안의 미니앱 게임과 브라우저 웹 게임 두 가지예요. 아이폰에서도 되는지, 저장은 되는지 정리했어요.
+- [방치형 게임 뜻: 클리커·키우기 게임과 다른 점, 고르는 법](https://dkim453.github.io/guide/what-is-idle-game/): 방치형 게임은 직접 조작하지 않아도 알아서 진행되고, 앱을 꺼 둔 동안에도 보상이 쌓이는 게임이에요. 클리커·키우기 게임과 무엇이 다른지, 어떻게 고르면 좋은지 정리했어요.
 
 ## 도구
 - [뽑기(가챠) 확률 계산기 — n번 뽑으면 나올 확률, 천장, 평균 횟수](https://dkim453.github.io/tools/gacha-calculator/): 확률 1%짜리를 100번 뽑으면 나올 확률은? 한 번 이상 나올 확률, 50%·90%·99%까지 필요한 횟수, 천장이 있을 때 평균 횟수와 비용을 바로 계산해요.
 
 ## 확률·스토어
-- [토스·원스토어판 확률 정보](https://dkim453.github.io/daebak-mine/odds.html): 확률형 아이템 확률표
-- [Google Play판 확률 정보](https://dkim453.github.io/daebak-mine/odds.google.html): 확률형 아이템 확률표
-- [스토어 페이지](https://play.google.com/store/apps/details?id=com.aucuaglabs.daebakmine)
-- [스토어 페이지](https://tossminiapp.com/d/daebak-mine)
-- [스토어 페이지](https://m.onestore.co.kr/v2/ko-kr/app/0001012362)
+- [확률 정보](https://dkim453.github.io/daebak-mine/odds.google.html): 확률형 아이템 확률표
+- [Google Play 스토어 페이지](https://play.google.com/store/apps/details?id=com.aucuaglabs.daebakmine)
