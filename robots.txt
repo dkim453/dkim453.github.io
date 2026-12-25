@@ -3,3 +3,4 @@ Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://dkim453.github.io/sitemap.xml
+Sitemap: https://dkim453.github.io/sitemap.txt
