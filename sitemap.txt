@@ -13,6 +13,7 @@ https://dkim453.github.io/ja/
 https://dkim453.github.io/daebak-mine/guide/skill-tree/
 https://dkim453.github.io/daebak-mine/guide/start/
 https://dkim453.github.io/daebak-mine/
+https://dkim453.github.io/guide/big-number-units/
 https://dkim453.github.io/guide/digging-game-mobile/
 https://dkim453.github.io/guide/f2p-idle-games/
 https://dkim453.github.io/guide/gacha-pity/
