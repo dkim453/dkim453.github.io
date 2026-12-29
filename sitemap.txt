@@ -11,6 +11,7 @@ https://dkim453.github.io/ja/guide/story-idle-game/
 https://dkim453.github.io/ja/guide/weapon-evolution/
 https://dkim453.github.io/ja/guide/what-is-idle-game/
 https://dkim453.github.io/ja/
+https://dkim453.github.io/daebak-mine/guide/gem/
 https://dkim453.github.io/daebak-mine/guide/skill-tree/
 https://dkim453.github.io/daebak-mine/guide/start/
 https://dkim453.github.io/daebak-mine/
