@@ -20,6 +20,7 @@ https://dkim453.github.io/guide/big-number-units/
 https://dkim453.github.io/guide/digging-game-mobile/
 https://dkim453.github.io/guide/f2p-idle-games/
 https://dkim453.github.io/guide/gacha-pity/
+https://dkim453.github.io/guide/keep-it-running/
 https://dkim453.github.io/guide/mining-games/
 https://dkim453.github.io/guide/weapon-evolution/
 https://dkim453.github.io/guide/what-is-idle-game/
