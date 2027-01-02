@@ -26,6 +26,7 @@ https://dkim453.github.io/guide/gacha-pity/
 https://dkim453.github.io/guide/keep-it-running/
 https://dkim453.github.io/guide/mining-games/
 https://dkim453.github.io/guide/mobile-hack-and-slash/
+https://dkim453.github.io/guide/one-hand-mobile-game/
 https://dkim453.github.io/guide/story-mobile-game/
 https://dkim453.github.io/guide/weapon-evolution/
 https://dkim453.github.io/guide/what-is-idle-game/
