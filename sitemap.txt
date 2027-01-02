@@ -7,6 +7,7 @@ https://dkim453.github.io/ja/guide/just-watch/
 https://dkim453.github.io/ja/guide/mining-game/
 https://dkim453.github.io/ja/guide/one-hand-game/
 https://dkim453.github.io/ja/guide/pixel-art-game/
+https://dkim453.github.io/ja/guide/satisfying-game/
 https://dkim453.github.io/ja/guide/skill-tree/
 https://dkim453.github.io/ja/guide/start/
 https://dkim453.github.io/ja/guide/story-idle-game/
